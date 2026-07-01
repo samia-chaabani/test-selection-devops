@@ -1,3 +1,9 @@
 backup_test.sql
 backup_test.tar.gz
 backup_filestore/
+
+backup_filestore/
+fix_password.py
+*.pdf
+*.sql
+*.tar.gz
